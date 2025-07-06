@@ -9,8 +9,6 @@
   <a href="https://github.com/doolijb/serene-pub/issues">Issues</a></b>
 </p>
 
-
-Welcome to the serene-pub wiki!
 # 🦊 Serene Pub
 
 **Modern, Open Source AI Roleplay Chat**
